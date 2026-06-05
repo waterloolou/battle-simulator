@@ -1,4 +1,4 @@
-import { Battle, Unit } from '../types/battle';
+import type { Battle, Unit } from '../types/battle';
 
 export interface UnitState {
   unitId: string;
